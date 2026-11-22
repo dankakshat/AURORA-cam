@@ -1,0 +1,1 @@
+<resources><style name="Theme.Aurora" parent="android:style/Theme.Material.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:colorAccent">#79D2FF</item><item name="android:navigationBarColor">#080A0D</item><item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">#080A0D</item></style></resources>

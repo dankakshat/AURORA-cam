@@ -1,0 +1,15 @@
+# Android/Gradle build outputs and local machine state
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+local.properties
+.publish-tmp/
+
+# Native and OS artifacts
+.externalNativeBuild/
+.cxx/
+*.log
+.DS_Store
+Thumbs.db
